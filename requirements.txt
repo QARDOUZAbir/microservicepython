@@ -1,0 +1,6 @@
+# Liste des dépendances
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+
